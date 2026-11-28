@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1795889152236,"sparkVersion":"4.2.0","uid":"VectorAssembler_7208a1412d1a","paramMap":{"inputCols":["PM25","PM10","NO","NO2","NOx","NH3","CO","SO2","O3","Benzene","Toluene","Xylene"],"outputCol":"features"},"defaultParamMap":{"handleInvalid":"error","outputCol":"VectorAssembler_7208a1412d1a__output"}}

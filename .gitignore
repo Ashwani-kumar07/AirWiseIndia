@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual Environments (bahut bade hain - upload mat karo)
+venv/
+env/
+linux_venv/
+.venv/
+
+# Spark temp files
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoint/
+
+# Hadoop
+hadoop/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Local backup files
+app_backup*.py
+.streamlit_backup
+
+# Local environment files
+.env
+.env.*
+
+# Spark checksum files
+*.crc
+
+

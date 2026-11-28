@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1795889163754,"sparkVersion":"4.2.0","uid":"StringIndexer_1f3e7455aff4","paramMap":{"handleInvalid":"skip","inputCol":"AQI_Bucket","outputCol":"label"},"defaultParamMap":{"handleInvalid":"error","outputCol":"StringIndexer_1f3e7455aff4__output","stringOrderType":"frequencyDesc"}}

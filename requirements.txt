@@ -1,0 +1,7 @@
+
+streamlit
+pandas
+numpy
+plotly
+pyspark==3.5.3
+pyarrow
